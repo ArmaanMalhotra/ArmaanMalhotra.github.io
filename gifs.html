@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GIF Observatory · Armaan Malhotra</title>
+  <meta name="theme-color" content="#0b0f1f">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎞️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="spotlight" aria-hidden="true"></div>
+  <div class="page">
+    <header class="topbar">
+      <a class="home" href="index.html">Armaan <span>Malhotra</span></a>
+      <nav aria-label="Pages">
+        <a class="pill-link" href="index.html">🚀 Home</a>
+        <a class="pill-link" href="thoughts.html">💭 Thoughts</a>
+        <a class="pill-link current" href="gifs.html" aria-current="page">🎞️ GIFs</a>
+        <a class="pill-link" href="professional.html">💼 Professional</a>
+        <button class="mode-toggle" type="button">🌌 Night Launch</button>
+      </nav>
+    </header>
+
+    <main>
+      <div class="page-head">
+        <h1>The GIF Observatory 🔭</h1>
+        <p>A carefully curated collection of moving pictures that describe my life better than my résumé does. Click any of them to zoom in.</p>
+      </div>
+      <div class="gif-wall" id="gif-wall"></div>
+      <dialog class="lightbox" id="lightbox" aria-label="Enlarged meme"></dialog>
+    </main>
+
+    <footer class="site-footer" style="margin-top:3rem">
+      <p>All memes handcrafted with emoji and questionable judgement. © <span class="year"></span> Armaan Malhotra · <a href="index.html">back to Mission Control</a></p>
+    </footer>
+  </div>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

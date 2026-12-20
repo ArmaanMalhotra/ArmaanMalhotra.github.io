@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blank Thoughts · Armaan Malhotra</title>
+  <meta name="theme-color" content="#0b0f1f">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💭</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="spotlight" aria-hidden="true"></div>
+  <div class="page">
+    <header class="topbar">
+      <a class="home" href="index.html">Armaan <span>Malhotra</span></a>
+      <nav aria-label="Pages">
+        <a class="pill-link" href="index.html">🚀 Home</a>
+        <a class="pill-link current" href="thoughts.html" aria-current="page">💭 Thoughts</a>
+        <a class="pill-link" href="gifs.html">🎞️ GIFs</a>
+        <a class="pill-link" href="professional.html">💼 Professional</a>
+        <button class="mode-toggle" type="button">🌌 Night Launch</button>
+      </nav>
+    </header>
+
+    <main>
+      <div class="page-head">
+        <h1>Blank Thoughts 💭</h1>
+        <p>Unfiltered shower thoughts from somewhere between a problem set and a spreadsheet. None of them are peer-reviewed. Some of them are barely reviewed.</p>
+        <button class="btn" id="shuffle-btn" type="button">🔀 Shuffle my brain</button>
+      </div>
+      <ul class="thought-list" id="thought-list"></ul>
+    </main>
+
+    <footer class="site-footer" style="margin-top:3rem">
+      <p>Thoughts may be revised without notice. © <span class="year"></span> Armaan Malhotra · <a href="index.html">back to Mission Control</a></p>
+    </footer>
+  </div>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
