@@ -1,454 +1,143 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Armaan Malhotra · Mission Control</title>
-  <meta name="description" content="Armaan Malhotra: astrophysics and business economics at UChicago, ex-founder, VC club board member, and amateur boxer. Come launch a rocket.">
-  <meta name="theme-color" content="#0b0f1f">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Armaan Malhotra · Projects and campus work</title>
+  <meta name="description" content="Astrophysics and business economics at UChicago. Six browser demos, an orbit calculator and a classroom exercise on AI notes.">
+  <link rel="canonical" href="https://armaanmalhotra.github.io/">
+  <meta property="og:title" content="Armaan Malhotra · Projects and campus work">
+  <meta property="og:description" content="Astrophysics and business economics at UChicago. Six browser demos, an orbit calculator and a classroom exercise on AI notes.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://armaanmalhotra.github.io/">
+  <meta property="og:image" content="https://armaanmalhotra.github.io/assets/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf9f3">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="css/portfolio.css">
 </head>
 <body>
-  <a class="skip-link" href="#content">Skip to content</a>
-  <div class="spotlight" aria-hidden="true"></div>
-  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="side-nav">☰</button>
-
-  <div class="layout">
-    <!-- ================= Sidebar ================= -->
-    <header class="sidebar">
-      <div class="avatar" title="Hi! (click me)">
-        <img src="assets/photos/headshot.jpg" alt="Armaan Malhotra" data-emoji="🧑‍🚀">
-      </div>
-      <h1 class="name" title="Psst, try triple-clicking">Armaan <span>Malhotra</span></h1>
-      <p class="role" id="typewriter" aria-label="Astrophysics student, founder, VC club board member, boxer"><span class="tw-text" aria-hidden="true"></span><span class="caret" aria-hidden="true">&nbsp;</span></p>
-      <p class="tagline">Astrophysics + Business Economics at UChicago. I like stars, spreadsheets, and startups. In that order, depending on the day.</p>
-      <span class="version">v. 1.0: now with 30% more asteroids</span>
-
-      <nav class="side-nav" id="side-nav" aria-label="Sections">
-        <ol>
-          <li><a href="#launch"><span class="num">00.</span> Launch</a></li>
-          <li><a href="#about"><span class="num">01.</span> About</a></li>
-          <li><a href="#flight-log"><span class="num">02.</span> Flight Log</a></li>
-          <li><a href="#payloads"><span class="num">03.</span> Payloads</a></li>
-          <li><a href="#fun-zone"><span class="num">04.</span> Fun Zone</a></li>
-          <li><a href="#ground-stations"><span class="num">05.</span> Ground Stations</a></li>
-          <li><a href="thoughts.html"><span class="num">06.</span> Blank Thoughts</a></li>
-          <li><a href="gifs.html"><span class="num">07.</span> GIF Observatory</a></li>
-        </ol>
-      </nav>
-
-      <div class="side-bottom">
-        <div class="side-links">
-          <a class="pill-link" href="professional.html">💼 Professional version →</a>
-          <button class="mode-toggle" type="button">🌌 Night Launch</button>
-        </div>
-        <ul class="socials" aria-label="Contact">
-          <li><a href="https://www.linkedin.com/in/armaan-malhotra-2b23832a2/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg></a></li>
-          <li><a href="mailto:armaanm@uchicago.edu" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></a></li>
-          <li><a href="https://github.com/ArmaanMalhotra" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.4 16.6 4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0 4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></svg></a></li>
-        </ul>
-      </div>
-    </header>
-
-    <!-- ================= Content ================= -->
-    <main class="content" id="content">
-
-      <!-- 00. Launch pad -->
-      <section class="hero" id="launch" aria-label="Rocket launch">
-        <div class="launch-wrap">
-          <canvas id="launch-canvas" aria-label="Animated night sky with a rocket on a launch pad"></canvas>
-          <div class="hero-overlay">
-            <div class="kicker">Mission Control · Chicago, IL</div>
-            <h2>Hi, I'm Armaan. Press the big button.</h2>
-          </div>
-          <div class="launch-controls">
-            <span class="launch-status" id="launch-status" aria-live="polite"></span>
-            <button class="btn primary" id="launch-btn" type="button"><span aria-hidden="true">🚀</span> Launch</button>
-          </div>
-        </div>
-      </section>
-
-      <!-- 01. About -->
-      <section class="section reveal" id="about">
-        <button class="peeker" type="button" aria-label="A curious alien" data-tip="I'm just here for the asteroids 👽">👽</button>
-        <h2 class="section-title"><span class="num">01.</span> About</h2>
-        <p class="lead">
-          I'm a second-year at the <strong>University of Chicago</strong>, doing a
-          <strong>B.S. in Astrophysics</strong> and a <strong>B.A. in Business Economics</strong>.
-          In other words, I wanted to understand the universe <em>and</em> figure out how to sell bits of it.
-        </p>
-        <p>
-          I grew up in <strong>London</strong> and went to <strong>St Paul's School</strong>, where I came out with
-          A*A*A*A*A in Maths, Further Maths, Physics, Economics and History. I also wrote a
-          <strong>40,000-word dissertation</strong> on whether you should invest in
-          <strong>asteroid mining</strong>. (Short answer: it's complicated. Long answer: 40,000 words.)
-        </p>
-        <p>
-          Since then I've been chasing the overlap between science and business. I've run my own
-          e-commerce store, built revenue forecasting models at <strong>Medallia</strong>, sat on the
-          board of UChicago's VC club <strong>Gotham Chi</strong>, and helped out at an early-stage AI startup.
-          Off the clock you'll find me playing squash, boxing, hiking, losing (strategically) at poker,
-          or reading a biography of someone much more productive than me.
-        </p>
-
-        <div class="polaroids">
-          <figure class="polaroid">
-            <div class="frame"><img src="assets/photos/photo1.jpg" alt="Armaan in London" data-emoji="🇬🇧" data-fallback="London origins"></div>
-            <figcaption>London origins</figcaption>
-          </figure>
-          <figure class="polaroid">
-            <div class="frame"><img src="assets/photos/photo2.jpg" alt="Armaan at UChicago" data-emoji="🏛️" data-fallback="UChicago gothic vibes"></div>
-            <figcaption>Hyde Park</figcaption>
-          </figure>
-          <figure class="polaroid">
-            <div class="frame"><img src="assets/photos/photo3.jpg" alt="Armaan boxing or hiking" data-emoji="🥊" data-fallback="action shot"></div>
-            <figcaption>Gloves on</figcaption>
-          </figure>
-          <figure class="polaroid">
-            <div class="frame"><img src="assets/photos/photo4.jpg" alt="Armaan at an event" data-emoji="🎤" data-fallback="looking professional"></div>
-            <figcaption>Business mode</figcaption>
-          </figure>
-        </div>
-
-        <div class="thought">
-          <span class="thought-face" aria-hidden="true">🤔</span>
-          <button class="thought-bubble" id="thought-bubble" type="button">
-            <span class="bubble-text"></span>
-            <span class="hint">click for another blank thought</span>
-          </button>
-        </div>
-        <p class="thought-more"><a href="thoughts.html">Read all my blank thoughts →</a></p>
-      </section>
-
-      <!-- 02. Flight Log -->
-      <section class="section reveal" id="flight-log">
-        <button class="peeker" type="button" aria-label="A satellite" data-tip="Tracking your scroll position 🛰️">🛰️</button>
-        <h2 class="section-title"><span class="num">02.</span> Flight Log</h2>
-        <p>Everything I've done so far, newest first. Click any mission for the debrief.</p>
-
-        <ol class="log">
-          <li class="log-item">
-            <button class="log-head" aria-expanded="false">
-              <span class="log-date">Jun 2026 – Now</span>
-              <span class="log-main">
-                <span class="log-title">Client Services Intern → Part-time · <span class="org">Medallia</span></span>
-                <span class="log-blurb">Forecasting, utilization analytics and an internal web app for a B2B customer-experience platform.</span>
-              </span>
-              <span class="log-plus" aria-hidden="true">+</span>
-            </button>
-            <div class="log-detail"><div>
-              <ul>
-                <li>Built a revenue forecasting model that predicted services revenue to <strong>within 1%</strong>.</li>
-                <li>Coded a web app for visualising consultant utilization that beat anything else in the org.</li>
-                <li>Only one of a cohort of 13 to be offered a part-time continuation role.</li>
-              </ul>
-              <ul class="tags"><li>Forecasting</li><li>Excel</li><li>Web app</li><li>Washington, DC</li></ul>
-              <p class="aside">// fun fact: the 1% was not luck. Mostly.</p>
-            </div></div>
-          </li>
-
-          <li class="log-item">
-            <button class="log-head" aria-expanded="false">
-              <span class="log-date">Jul 2026 – Now</span>
-              <span class="log-main">
-                <span class="log-title">Operations &amp; Finance · <span class="org">Stealth AI Startup</span></span>
-                <span class="log-blurb">Sales, ops and financial modelling for a small B2B AI startup in Irvine, CA.</span>
-              </span>
-              <span class="log-plus" aria-hidden="true">+</span>
-            </button>
-            <div class="log-detail"><div>
-              <ul>
-                <li>Built an AI CRM tool, a financial model and a full sales outreach &amp; cold-calling pipeline.</li>
-              </ul>
-              <ul class="tags"><li>AI</li><li>CRM</li><li>Financial modelling</li><li>Sales</li></ul>
-              <p class="aside">// it's stealth, so that's all I'm allowed to say 🤫</p>
-            </div></div>
-          </li>
-
-          <li class="log-item">
-            <button class="log-head" aria-expanded="false">
-              <span class="log-date">Sep 2025 – Now</span>
-              <span class="log-main">
-                <span class="log-title">Elected Board Member, Startup Outreach · <span class="org">Gotham Chi</span></span>
-                <span class="log-blurb">UChicago's VC club. I lead startup outreach and work with VC firms nationwide.</span>
-              </span>
-              <span class="log-plus" aria-hidden="true">+</span>
-            </button>
-            <div class="log-detail"><div>
-              <ul>
-                <li>Ran projects for SF-based VC firm Euclid and for Techstars, building investment models.</li>
-                <li>Now head of startup outreach.</li>
-              </ul>
-              <ul class="tags"><li>Venture Capital</li><li>Investment models</li><li>PitchBook</li></ul>
-            </div></div>
-          </li>
-
-          <li class="log-item">
-            <button class="log-head" aria-expanded="false">
-              <span class="log-date">Sep 2025 – Now</span>
-              <span class="log-main">
-                <span class="log-title">Accepted Member · <span class="org">ILC Startup</span></span>
-                <span class="log-blurb">Learning directly from founders whose companies are worth more than $1bn.</span>
-              </span>
-              <span class="log-plus" aria-hidden="true">+</span>
-            </button>
-            <div class="log-detail"><div>
-              <ul>
-                <li>Ran go-to-market for <strong>Hivemind</strong>, an AI decision tool we built and pitched to small Chicago restaurants.</li>
-              </ul>
-              <ul class="tags"><li>AI</li><li>Product</li><li>Founders</li></ul>
-            </div></div>
-          </li>
-
-          <li class="log-item">
-            <button class="log-head" aria-expanded="false">
-              <span class="log-date">Jun 2025</span>
-              <span class="log-main">
-                <span class="log-title">Charity Triathlon · <span class="org">Fundraiser</span></span>
-                <span class="log-blurb">Swam, cycled and ran to raise £650 for my grandmother's charity in India.</span>
-              </span>
-              <span class="log-plus" aria-hidden="true">+</span>
-            </button>
-            <div class="log-detail"><div>
-              <p class="aside">// my legs are still negotiating a settlement</p>
-            </div></div>
-          </li>
-
-          <li class="log-item">
-            <button class="log-head" aria-expanded="false">
-              <span class="log-date">Jan 2022 – Jun 2025</span>
-              <span class="log-main">
-                <span class="log-title">Founder &amp; CEO · <span class="org">Pawtopia Store</span></span>
-                <span class="log-blurb">Started an e-commerce pet store at school and grew it to $50k in revenue.</span>
-              </span>
-              <span class="log-plus" aria-hidden="true">+</span>
-            </button>
-            <div class="log-detail"><div>
-              <ul>
-                <li>Packed and shipped 1,200+ orders to 15 countries using a semi-automatic fulfilment chain I designed.</li>
-                <li>Invested $20k+ in digital ads, reaching 5.41M viewers and 40,000 store visitors.</li>
-                <li>Removed 900 kg of CO₂ along the way.</li>
-              </ul>
-              <ul class="tags"><li>E-commerce</li><li>Ads</li><li>Logistics</li><li>London</li></ul>
-              <p class="aside">// my bedroom was the warehouse. My parents were thrilled.</p>
-            </div></div>
-          </li>
-
-          <li class="log-item">
-            <button class="log-head" aria-expanded="false">
-              <span class="log-date">Sep 2023 – Jul 2025</span>
-              <span class="log-main">
-                <span class="log-title">Gold Award · <span class="org">Duke of Edinburgh</span></span>
-                <span class="log-blurb">18 months of boxing, 12 as a startup CMO, 6 volunteering, and a 5-night expedition in Wales.</span>
-              </span>
-              <span class="log-plus" aria-hidden="true">+</span>
-            </button>
-            <div class="log-detail"><div>
-              <p class="aside">// Wales: beautiful, wet, and full of judgemental sheep 🐑</p>
-            </div></div>
-          </li>
-
-          <li class="log-item">
-            <button class="log-head" aria-expanded="false">
-              <span class="log-date">Sep 2023 – Jun 2024</span>
-              <span class="log-main">
-                <span class="log-title">CMO · <span class="org">Young Enterprise</span></span>
-                <span class="log-blurb">Marketed a food container that keeps fruit fresh longer, to cut household food waste.</span>
-              </span>
-              <span class="log-plus" aria-hidden="true">+</span>
-            </button>
-            <div class="log-detail"><div>
-              <ul><li>Won <strong>Best Marketing</strong> and <strong>Best Company</strong> at the regional finals. 🍓🏆</li></ul>
-              <ul class="tags"><li>Marketing</li><li>Sustainability</li></ul>
-            </div></div>
-          </li>
-
-          <li class="log-item">
-            <button class="log-head" aria-expanded="false">
-              <span class="log-date">Jul – Aug 2023</span>
-              <span class="log-main">
-                <span class="log-title">Summer School · <span class="org">Somerville College, Oxford</span></span>
-                <span class="log-blurb">Three weeks of planetary motion, special and general relativity. The start of the space obsession.</span>
-              </span>
-              <span class="log-plus" aria-hidden="true">+</span>
-            </button>
-            <div class="log-detail"><div>
-              <p class="aside">// also: Senior Maths Challenge Gold, British Physics Olympiad Silver</p>
-            </div></div>
-          </li>
-        </ol>
-
-        <a class="arrow-link" href="professional.html">See the professional version <span aria-hidden="true">→</span></a>
-      </section>
-
-      <!-- 03. Payloads -->
-      <section class="section reveal" id="payloads">
-        <button class="peeker" type="button" aria-label="A comet" data-tip="Flip the cards. They have secrets. ☄️">☄️</button>
-        <h2 class="section-title"><span class="num">03.</span> Payloads</h2>
-        <p>Things I've built, shipped or written. Click a card to flip it.</p>
-
-        <div class="cards">
-          <div class="card" tabindex="0" role="button" aria-pressed="false" aria-label="Pawtopia, flip for more">
-            <div class="card-inner">
-              <div class="card-face card-front">
-                <span class="flip-hint">↻ flip</span>
-                <span class="card-emoji" aria-hidden="true">🐾</span>
-                <h3>Pawtopia</h3>
-                <p>The pet e-commerce store I ran from school, for three and a half years.</p>
-                <div class="stats">
-                  <div class="stat"><b data-count="50000" data-prefix="$">$0</b><small>revenue</small></div>
-                  <div class="stat"><b data-count="1200" data-suffix="+">0</b><small>orders</small></div>
-                  <div class="stat"><b data-count="15">0</b><small>countries</small></div>
-                </div>
-              </div>
-              <div class="card-face card-back">
-                <h3>Behind the scenes</h3>
-                <p>5.41 million ad views, 40,000 store visitors, and 900 kg of CO₂ removed. Fulfilment HQ: my bedroom floor.</p>
-                <p class="quip">"Still don't own a dog."</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="card" tabindex="0" role="button" aria-pressed="false" aria-label="Practice Table, flip for more">
-            <div class="card-inner">
-              <div class="card-face card-front">
-                <span class="flip-hint">↻ flip</span>
-                <span class="card-emoji" aria-hidden="true">🃏</span>
-                <h3>Practice Table</h3>
-                <p>A poker trainer that runs in your browser. The best bots solve each spot live while you play.</p>
-                <ul class="tags"><li>JavaScript</li><li>Game theory</li></ul>
-              </div>
-              <div class="card-face card-back">
-                <h3>Is it any good?</h3>
-                <p>Level with Slumbot, the 2018 computer poker champion, over 20,000 hands. <a href="https://github.com/ArmaanMalhotra/poker-app" target="_blank" rel="noopener">Code and results</a></p>
-                <p class="quip">"Everything that failed is in there too."</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="card" tabindex="0" role="button" aria-pressed="false" aria-label="Medallia forecasting, flip for more">
-            <div class="card-inner">
-              <div class="card-face card-front">
-                <span class="flip-hint">↻ flip</span>
-                <span class="card-emoji" aria-hidden="true">📈</span>
-                <h3>The 1% Forecast</h3>
-                <p>A services-revenue forecasting model plus a utilization web app at Medallia.</p>
-                <div class="stats">
-                  <div class="stat"><b data-count="1" data-prefix="±" data-suffix="%">0</b><small>accuracy</small></div>
-                  <div class="stat"><b data-count="1" data-suffix=" of 13">0</b><small>kept on</small></div>
-                </div>
-              </div>
-              <div class="card-face card-back">
-                <h3>Yes, really</h3>
-                <p>It predicted services revenue to within 1%, and that got me the only part-time role offered to the cohort.</p>
-                <p class="quip">"My sleep forecast is less accurate."</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="card" tabindex="0" role="button" aria-pressed="false" aria-label="Asteroid mining dissertation, flip for more">
-            <div class="card-inner">
-              <div class="card-face card-front">
-                <span class="flip-hint">↻ flip</span>
-                <span class="card-emoji" aria-hidden="true">🪨</span>
-                <h3>Should I Invest in Asteroid Mining?</h3>
-                <p>My EPQ dissertation, graded A*.</p>
-                <div class="stats">
-                  <div class="stat"><b data-count="40000">0</b><small>words</small></div>
-                  <div class="stat"><b data-count="150">0</b><small>sources</small></div>
-                </div>
-              </div>
-              <div class="card-face card-back">
-                <h3>The verdict</h3>
-                <p>There's huge long-term potential, held back by launch costs, legal grey areas, and the small problem of crashing platinum prices.</p>
-                <p class="quip">"The asteroids haven't replied."</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 04. Fun Zone -->
-      <section class="section reveal" id="fun-zone">
-        <button class="peeker" type="button" aria-label="A dice" data-tip="Responsible gambling: this is pretend 🎲">🎲</button>
-        <h2 class="section-title"><span class="num">04.</span> Fun Zone</h2>
-        <p>The scientifically rigorous part of the site.</p>
-
-        <div class="fun-grid">
-          <div class="widget" id="quiz">
-            <h3>🪐 Should you invest in asteroid mining?</h3>
-            <p class="sub">A 3-question quiz. I wrote 40,000 words on this, so you don't have to.</p>
-            <span class="quiz-progress"></span>
-            <p class="quiz-q"></p>
-            <div class="quiz-options"></div>
-            <p class="verdict" aria-live="polite"></p>
-          </div>
-
-          <div class="widget">
-            <h3>🃏 Armaan's Poker Table</h3>
-            <p class="sub">Deal yourself five cards. No real money. Mostly.</p>
-            <div class="hand" id="hand">
-              <div class="playing-card back"></div><div class="playing-card back"></div><div class="playing-card back"></div><div class="playing-card back"></div><div class="playing-card back"></div>
-            </div>
-            <p class="poker-result" id="poker-result" aria-live="polite"></p>
-            <button class="btn" id="poker-btn" type="button">Deal</button>
-          </div>
-
-          <div class="widget">
-            <h3>🥊 Punch the bag</h3>
-            <p class="sub">18 months of DofE boxing, condensed into one button.</p>
-            <div class="glove-stage">
-              <button class="glove" id="glove" type="button" aria-label="Punch">🥊</button>
-              <span class="bag" id="bag" aria-hidden="true">🎯</span>
-              <span class="punch-count" id="punch-count" aria-live="polite">0</span>
-            </div>
-            <p class="punch-msg" id="punch-msg">Click the glove. You know you want to.</p>
-          </div>
-
-          <div class="widget">
-            <h3>🎞️ Random meme generator</h3>
-            <p class="sub">Hand-crafted memes. <a href="gifs.html">See the full GIF Observatory →</a></p>
-            <div class="meme-slot" id="meme-slot"></div>
-            <button class="btn" id="meme-btn" type="button">Another one</button>
-          </div>
-        </div>
-      </section>
-
-      <!-- 05. Ground Stations -->
-      <section class="section reveal" id="ground-stations">
-        <button class="peeker" type="button" aria-label="A telescope" data-tip="Go outside. Then come back. 🔭">🔭</button>
-        <h2 class="section-title"><span class="num">05.</span> Ground Stations</h2>
-        <p>Sites I actually use, with honest reviews.</p>
-        <ul class="links">
-          <li><a href="https://apod.nasa.gov/apod/" target="_blank" rel="noopener"><span class="lt">NASA · Astronomy Picture of the Day</span><span class="roast">Daily proof the universe has better taste in decor than my dorm.</span></a></li>
-          <li><a href="https://eyes.nasa.gov/" target="_blank" rel="noopener"><span class="lt">NASA's Eyes on the Solar System</span><span class="roast">Track real spacecraft live. Procrastination, but make it scientific.</span></a></li>
-          <li><a href="https://stellarium-web.org/" target="_blank" rel="noopener"><span class="lt">Stellarium Web</span><span class="roast">A planetarium in your browser, for when Chicago's clouds cancel the real one.</span></a></li>
-          <li><a href="https://ourworldindata.org/" target="_blank" rel="noopener"><span class="lt">Our World in Data</span><span class="roast">Charts so good they make my Excel models feel insecure.</span></a></li>
-          <li><a href="https://paulgraham.com/articles.html" target="_blank" rel="noopener"><span class="lt">Paul Graham's Essays</span><span class="roast">Required reading before every startup idea I'll definitely finish.</span></a></li>
-          <li><a href="https://pitchbook.com/news" target="_blank" rel="noopener"><span class="lt">PitchBook News</span><span class="roast">Where I read about billion-dollar rounds with my $4 coffee.</span></a></li>
-          <li><a href="https://astro.uchicago.edu/" target="_blank" rel="noopener"><span class="lt">UChicago Astronomy &amp; Astrophysics</span><span class="roast">Home base. Where fun goes to get a rigorous proof.</span></a></li>
-          <li><a href="https://xkcd.com/" target="_blank" rel="noopener"><span class="lt">xkcd</span><span class="roast">The only peer-reviewed source in my bibliography I fully understand.</span></a></li>
-        </ul>
-      </section>
-
-      <footer class="site-footer">
-        <p>
-          Designed in my head and coded in VS Code, fuelled by Hyde Park coffee. Layout inspired by
-          <a href="https://brittanychiang.com" target="_blank" rel="noopener">Brittany Chiang</a>, vibes inspired by
-          <a href="https://lynnandtonic.com" target="_blank" rel="noopener">Lynn Fisher</a>. Set in Fraunces, Inter and JetBrains Mono.
-          No asteroids were mined in the making of this site. © <span class="year"></span> Armaan Malhotra.
-        </p>
-        <span class="secret">psst… ↑ ↑ ↓ ↓ ← → ← → B A</span>
-      </footer>
-    </main>
+<a class="skip" href="#content">Skip to content</a>
+<header class="mast frame">
+  <a href="./" class="brand"><img src="assets/mark.svg" alt="" width="41" height="41">Armaan Malhotra</a>
+  <nav aria-label="Main">
+    <a href="./#work">Projects</a>
+    <a href="professional.html">Experience</a>
+    <a href="https://github.com/ArmaanMalhotra">GitHub ↗</a>
+    <a class="email" href="mailto:armaanm@uchicago.edu">Email me</a>
+  </nav>
+</header>
+<main id="content">
+<section class="hero frame">
+  <div class="intro">
+    <div class="eyebrow"><i></i> University of Chicago &nbsp; / &nbsp; ’29</div>
+    <h1>Armaan<br>Malhotra<span>.</span></h1>
+    <p>I study astrophysics and business economics. I build tools for satellite teams, run startup outreach at Gotham Chi and play poker against my own bots.</p>
+    <div class="actions"><a class="button" href="#work">Try my projects <span>↓</span></a><a class="textlink" href="professional.html">My background ↗</a></div>
   </div>
-
-  <script src="js/data.js"></script>
-  <script src="js/main.js"></script>
-  <script src="js/rocket.js"></script>
+  <figure class="orbit" aria-labelledby="orbit-title">
+    <svg class="diagram" viewBox="0 0 560 365" role="img" aria-label="A satellite on an inclined orbit around Earth, with Chicago marked in orange. Schematic, not to scale.">
+      <defs>
+        <path id="star" d="M0 -4V4M-4 0H4"/>
+        <pattern id="solar" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#143d34"/><path d="M0 0H6V6" stroke="#faf9f3" stroke-width=".9" fill="none"/></pattern>
+      </defs>
+      <g stroke="#527064" stroke-width="1.1" fill="none">
+        <use href="#star" x="80" y="99"/><use href="#star" x="182" y="36"/><use href="#star" x="491" y="242"/><use href="#star" x="397" y="327"/>
+        <path stroke="#9eac9c" stroke-width=".8" stroke-dasharray="2 5" d="M280 2V355M20 181H540"/>
+        <circle cx="280" cy="181" r="159" stroke="#c3cabe" stroke-dasharray="1 5"/>
+        <circle cx="136" cy="142" r="2" fill="#527064"/><circle cx="435" cy="211" r="2" fill="#527064"/><circle cx="471" cy="152" r="1.5" fill="#527064"/>
+      </g>
+      <g transform="translate(280 181) rotate(-27)">
+        <ellipse class="track" rx="206" ry="76" fill="none" stroke="#b55429" stroke-dasharray="4 5" stroke-width="1.6"/>
+      </g>
+      <image href="assets/earth.svg" width="264" height="264" x="148" y="49"/>
+      <g transform="translate(280 181) rotate(-27)">
+        <path id="arc" d="M -206 0 A 206 76 0 0 0 206 0" fill="none" stroke="#ec5820" stroke-width="3"/>
+        <g id="satellite" transform="translate(206 0) rotate(8)" stroke="#12372f" stroke-width="1.6" stroke-linejoin="round">
+          <path d="M-29 0H29M0-8V-23M-4-20Q0-14 4-20" fill="none"/>
+          <rect x="-35" y="-8" width="22" height="16" fill="url(#solar)"/>
+          <rect x="13" y="-8" width="22" height="16" fill="url(#solar)"/>
+          <rect x="-9" y="-11" width="18" height="22" fill="#ff703b" rx="2"/>
+          <path d="M-9-6H9M-9 5H9M-4 11v6h8v-6" fill="#fffbed"/>
+          <circle cy="-23" r="2.3" fill="#ff703b"/>
+        </g>
+      </g>
+      <g font-family="monospace" font-size="11" letter-spacing="1.4" fill="#456558"><text x="22" y="32">FIG. 01</text><text x="538" y="342" text-anchor="end">LOW EARTH ORBIT</text></g>
+    </svg>
+    <figcaption>
+      <div class="instrument" aria-live="polite" aria-atomic="true">
+        <label id="orbit-title" for="altitude">Altitude <b id="height">500 km</b></label>
+        <div>Orbit time <b id="period">94.6 min</b></div>
+        <div>Speed <b id="speed">7.61 km/s</b></div>
+      </div>
+      <input type="range" id="altitude" min="200" max="1800" step="25" value="500" aria-describedby="help">
+      <div id="help">Drag to change altitude · <a href="https://github.com/ArmaanMalhotra/ArmaanMalhotra.github.io#orbit-calculator">How it works</a></div>
+    </figcaption>
+  </figure>
+</section>
+<section id="work" class="frame divide">
+  <div class="sectionhead"><h2>Selected projects</h2>
+  <div id="filters" role="group" aria-label="Filter projects" hidden>
+    <button data-filter="all" aria-pressed="true">All six</button>
+    <button data-filter="space" aria-pressed="false">Space</button>
+    <button data-filter="tools" aria-pressed="false">AI tools</button>
+    <button data-filter="games" aria-pressed="false">Games</button>
+  </div><span class="sr" role="status" id="count"></span></div>
+  <article data-category="tools">
+    <svg class="glyph" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15v10m6-18v26m6-22v18m6-24v30m6-24v18m6-14v10"/></svg>
+    <div><h3><a href="/meeting-notetaker/lab.html">Meeting Notetaker</a></h3><small>JavaScript · Swift</small></div>
+    <p>A student asks an AI note-taker to say the midterm is cancelled. See if you can catch the mistake in the lecture summary.</p>
+    <div class="demo"><a href="/meeting-notetaker/lab.html">Check the notes ↗</a><a href="https://github.com/ArmaanMalhotra/meeting-notetaker" aria-label="Meeting Notetaker source code">Source</a></div>
+  </article>
+  <article data-category="space">
+    <svg class="glyph" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="6" width="32" height="28" rx="3"/><path d="M4 14h32M14 14v20M20 28l4-5 3 2 4-6"/></svg>
+    <div><h3><a href="/satsheet/">Satsheet</a></h3><small>TypeScript · React</small></div>
+    <p>Fit a heavier battery in a CubeSat and see which engineering requirements fail. All the budgets update together.</p>
+    <div class="demo"><a href="/satsheet/">Swap a battery ↗</a><a href="https://github.com/ArmaanMalhotra/satsheet" aria-label="Satsheet source code">Source</a></div>
+  </article>
+  <article data-category="games">
+    <svg class="glyph" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(-16 20 20)"><rect x="6" y="5" width="21" height="29" rx="3"/><path d="M16.5 12l5.5 7-5.5 7L11 19Z"/></g><path d="M27 5l8 2a3 3 0 0 1 2 4l-6 23a3 3 0 0 1-4 2l-5-1"/></svg>
+    <div><h3><a href="/poker-app/?demo=learn">Practice Table</a></h3><small>JavaScript · Game theory</small></div>
+    <p>Play a hand against two bots. The solver reviews each decision using only the information you had at the time.</p>
+    <div class="demo"><a href="/poker-app/?demo=learn">Deal a hand ↗</a><a href="https://github.com/ArmaanMalhotra/poker-app" aria-label="Practice Table source code">Source</a></div>
+  </article>
+  <article data-category="space">
+    <svg class="glyph" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="20" cy="20" r="11"/><ellipse cx="20" cy="20" rx="20" ry="6" transform="rotate(-40 20 20)"/><circle cx="34" cy="6" r="3" fill="currentColor"/></svg>
+    <div><h3><a href="/armaans-basilisk/#/run/06_eo_6u_imaging_downlink">Basilisk mission simulator</a></h3><small>Python · CesiumJS</small></div>
+    <p>A ground station goes dark. Then a solar panel fails. Follow 48 simulated hours of battery charge and downlink passes.</p>
+    <div class="demo"><a href="/armaans-basilisk/#/run/06_eo_6u_imaging_downlink">Replay a mission ↗</a><a href="https://github.com/ArmaanMalhotra/armaans-basilisk" aria-label="Basilisk mission simulator source code">Source</a></div>
+  </article>
+  <article data-category="space">
+    <svg class="glyph" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="26" height="30" rx="3"/><rect x="14" y="3" width="12" height="8" rx="2" fill="var(--paper)"/><path d="M13 20l5 5 9-9M14 30h12"/></svg>
+    <div><h3><a href="/armaans-ingenium/#/runs">Ingenium</a></h3><small>TypeScript · PostgreSQL</small></div>
+    <p>Walk through a satellite bench test as an operator. Capture a simulated reading and see a teammate sign off.</p>
+    <div class="demo"><a href="/armaans-ingenium/#/runs">Run a test ↗</a><a href="https://github.com/ArmaanMalhotra/armaans-ingenium" aria-label="Ingenium source code">Source</a></div>
+  </article>
+  <article data-category="tools">
+    <svg class="glyph" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13V8a3 3 0 0 1 3-3h5M27 5h5a3 3 0 0 1 3 3v5M5 27v5a3 3 0 0 0 3 3h5m14 0h5a3 3 0 0 0 3-3v-5"/><circle cx="20" cy="20" r="9"/><circle cx="20" cy="20" r="5"/></svg>
+    <div><h3><a href="/calories-from-photo/sample.html">Calories from Photo</a></h3><small>React Native · USDA</small></div>
+    <p>How much does a handful of almonds change a meal estimate? Adjust the portions with the same maths the photo log uses.</p>
+    <div class="demo"><a href="/calories-from-photo/sample.html">Build a breakfast ↗</a><a href="https://github.com/ArmaanMalhotra/calories-from-photo" aria-label="Calories from Photo source code">Source</a></div>
+  </article>
+</section>
+<section class="frame two" id="campus">
+<div><div class="eyebrow">On campus</div><h2>From a lecture to a workshop</h2></div>
+<div><p>I lead startup outreach on the board of Gotham Chi, UChicago’s venture capital club. I built a tool that researches startups and drafts the first email. Before sending a draft, I want to know which claims I can verify.</p>
+<p>I made a ten-minute exercise for pairs. Take a fictional economics lecture, check three claims against timestamps, then try the same prompt in Grok and compare answers.</p>
+<div class="actions"><a class="button" href="/meeting-notetaker/lab.html">Try the exercise ↗</a><a class="textlink" href="https://github.com/ArmaanMalhotra/meeting-notetaker/blob/main/docs/WORKSHOP.md">Workshop guide ↗</a></div></div>
+</section>
+<section class="frame two divide" id="about">
+<div><div class="eyebrow">Background</div><h2>Before Chicago</h2></div>
+<div><p>At 15, I started a pet shop in London. By the time I sold Pawtopia, it had shipped over 1,200 orders to 15 countries. At school I also founded the Entrepreneurship Society and wrote a 40,000-word dissertation on asteroid mining.</p>
+<p>Now I research orbital data centres for Geometry and work on the finance teams of the UChicago Space Program and SEDS. In my spare time I box and play squash.</p>
+<a class="textlink" href="professional.html">Experience and education ↗</a></div>
+</section>
+</main>
+<footer id="contact" class="frame">
+  <div><a class="mail" href="mailto:armaanm@uchicago.edu">armaanm@uchicago.edu</a><span>London &nbsp; / &nbsp; Chicago</span></div>
+  <nav aria-label="More links"><a href="https://www.linkedin.com/in/armaan-malhotra-2b23832a2/">LinkedIn ↗</a><a href="https://github.com/ArmaanMalhotra">GitHub ↗</a><a href="launch.html">Launch a rocket ↗</a></nav>
+</footer>
+<script src="js/orbit.js"></script>
+<script src="js/portfolio.js"></script>
 </body>
 </html>
